@@ -7,7 +7,7 @@ description: "Conference presentations by Pablo Villar-Abeijón in urban plannin
 <header class="page-hero inner-hero"><h1>Presentations &amp; Conferences</h1></header>
 ```
 
-::: {.site-content}
+::: {.site-content .conferences-content}
 
 ## **2026**
 -   **Urban Transitions 2026.** International Conference on Urban Transitions, **Sitges** (Spain).
@@ -16,7 +16,6 @@ description: "Conference presentations by Pablo Villar-Abeijón in urban plannin
 
     - *Active mobility interventions and gentrification. Can transformations in the built environment lead to changes in social composition?* (Poster)
 
-\
 
 -   **CIG26.** XIX Coloquio Ibérico de Geografía, **Lugo** (Galicia).
 
@@ -24,40 +23,38 @@ description: "Conference presentations by Pablo Villar-Abeijón in urban plannin
 
     - *Dinámicas de gentrificación en la Galicia urbana: una propuesta metodológica para ciudades medianas* (Poster)
 
-\
 
 -   **WPSC.** World Planning Schools Congress, **Helsinki** (Finland). 
 
-    *Pedestrianization and Retail. A New Trigger for Commercial Gentrification in Barcelona?* (Oral)
+    - *Pedestrianization and Retail. A New Trigger for Commercial Gentrification in Barcelona?* (Oral)
+
 
 ## **2025**
 
 -   **AESOP.** Association of European Schools of Planning Annual Congress, **Istanbul** (Türkiye). 
 
-    *Can pedestrianization trigger gentrification? Insights from Barcelona's streets.* (Oral)
+    - *Can pedestrianization trigger gentrification? Insights from Barcelona's streets.* (Oral)
 
-\
 
 -   **ENHR.** European Network for Housing Research Conference. **Grand Paris** (France). 
 
-    *Can pedestrianization trigger gentrification?* (Oral)
+    - *Can pedestrianization trigger gentrification?* (Oral)
+
 
 ## **2024**
 
 -   **AESOP.** Association of European Schools of Planning Annual Congress, **Paris** (France). 
 
-    *The 15-Minute City And Housing Affordability. Insights From The Spanish Cities Of Barcelona, Valencia, Palma And Granada.* (Oral)
+    - *The 15-Minute City And Housing Affordability. Insights From The Spanish Cities Of Barcelona, Valencia, Palma And Granada.* (Oral)
 
-\
 
 -   **Urban Transitions**. **Sitges** (Spain). 
 
-    *Can pedestrianization trigger gentrification? Insights from Barcelona's streets.* (Oral)
+    - *Can pedestrianization trigger gentrification? Insights from Barcelona's streets.* (Oral)
 
-\
 
 -   **IAPS**. International Conference Association of People-Environment Studies, **Barcelona** (Spain).
 
-    *The impact of proximity to amenities on housing affordability. Insights from Mediterranean 15-minute cities.* (Oral)
+    - *The impact of proximity to amenities on housing affordability. Insights from Mediterranean 15-minute cities.* (Oral)
 
 :::
