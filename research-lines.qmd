@@ -105,13 +105,13 @@ toc: false
     <summary class="research-summary">
       <img class="research-thumb" src="assets/images/pedestrianization-tourism.png" alt="" decoding="async">
       <span class="research-heading">
-        <span class="research-title">Sustainable Mobility and Neighbourhood Change</span>
-        <span class="research-question">Can active-mobility policies trigger gentrification?</span>
+        <span class="research-title">Sustainable Mobility and Gentrification </span>
+        <span class="research-question">Can active-mobility policies trigger socio-spatial restructuring?</span>
       </span>
       <span class="research-chevron" aria-hidden="true"></span>
     </summary>
     <div class="research-body">
-      <p>This research examines the impacts of pedestrianized streets and Superblocks on residential composition, commercial activity and housing markets using quasi-experimental methods. By identifying both the intended and unintended consequences of these interventions, it contributes to the design of urban policies that advance environmental sustainability while minimising displacement and social inequalities.</p>
+      <p>Sustainable mobility interventions are transforming the way cities are experienced, used and valued. This research investigates how pedestrianisation and cycling infrastructure reshape neighbourhoods, examining their implications for residential, commercial and housing market dynamics. By combining quasi-experimental methods and comparative spatial analysis, it explores the conditions under which environmental improvements may generate new forms of urban inequality. Ultimately, it addresses a central question for the sustainable urban transition: who benefits from the transformation of our cities, and who risks being left behind?</p>
       <figure class="research-figure">
         <img src="assets/images/pedestrianization-tourism.png" alt="Map of pedestrianisation and tourism" loading="lazy" decoding="async">
       </figure>
@@ -120,6 +120,8 @@ toc: false
         <ul>
           <li><a href="https://doi.org/10.1016/j.trd.2025.104718">Can pedestrianization trigger gentrification? Analysis of Barcelona&#x27;s sociodemographic changes following pedestrianization schemes</a></li>
           <li><a href="https://doi.org/10.1016/j.apgeog.2026.103947">The effects of pedestrianization on commercial dynamics a quasi-experimental study in Barcelona</a></li>
+          <li>Active mobility infrastructure and neighbourhood gentrification. A multi-city spatial analysis of pedestrian and cycling interventions. <em>(Under review)</em></li>
+
         </ul>
       </div>
     </div>
@@ -129,13 +131,13 @@ toc: false
     <summary class="research-summary">
       <img class="research-thumb" src="assets/images/proximity-rents.png" alt="" decoding="async">
       <span class="research-heading">
-        <span class="research-title">Urban Proximity and Housing Affordability</span>
+        <span class="research-title">The 15-Minute City and Housing Affordability</span>
         <span class="research-question">Can cities become more accessible without becoming less affordable?</span>
       </span>
       <span class="research-chevron" aria-hidden="true"></span>
     </summary>
     <div class="research-body">
-      <p>This research explores how proximity to everyday amenities shapes housing markets within the 15-minute city framework. By combining spatial analysis with econometric modelling, it examines whether accessibility premiums vary across neighbourhoods and cities, providing insights into how urban planning can improve access to services while supporting more equitable housing outcomes.</p>
+      <p>This research explores how proximity to everyday amenities shapes housing markets within the 15-minute city framework. By combining spatial analysis with econometric modelling, it examines whether accessibility premiums vary across neighbourhoods and four Mediterranean cities, providing insights into how urban planning can improve access to services while supporting more equitable housing outcomes.</p>
       <figure class="research-figure">
         <img src="assets/images/proximity-rents.png" alt="Research figure on proximity and rental prices" loading="lazy" decoding="async">
       </figure>
@@ -175,13 +177,13 @@ toc: false
     <summary class="research-summary">
       <img class="research-thumb" src="assets/images/acceptability-model.png" alt="" decoding="async">
       <span class="research-heading">
-        <span class="research-title">Public Support for Sustainable Mobility Policies</span>
-        <span class="research-question">Why do sustainable urban interventions sometimes face opposition, even among environmentally minded residents?</span>
+        <span class="research-title">The Politics of Sustainable Urban Mobility</span>
+        <span class="research-question">How do public narratives and fears of gentrification shape the acceptance of sustainable urban transformations?</span>
       </span>
       <span class="research-chevron" aria-hidden="true"></span>
     </summary>
     <div class="research-body">
-      <p>This research explores whether concerns about neighbourhood change and perceived gentrification shape public support for pedestrianisation, Superblocks and other sustainable mobility policies. By examining the social and political dimensions of urban transformation, it seeks to identify how cities can implement climate policies that are not only environmentally effective but also socially legitimate and broadly supported.</p>
+      <p>Transforming urban mobility is not only a technical or environmental challenge, but also a social and political one. This research explores how sustainable mobility interventions become contested through media narratives, political discourse and public perceptions. Combining computational text analysis with survey-based research, it examines how these interventions are framed and debated, and how concerns about gentrification, perceived fairness and institutional trust shape public support. Ultimately, it seeks to understand the social and political conditions under which sustainable urban transformations can gain legitimacy and public acceptance.</p>
       <figure class="research-figure">
         <img src="assets/images/acceptability-model.png" alt="Model of public support for sustainable mobility policies" loading="lazy" decoding="async">
       </figure>
@@ -193,12 +195,12 @@ toc: false
       <img class="research-thumb" src="assets/images/galicia-gentrification.jpg" alt="" decoding="async">
       <span class="research-heading">
         <span class="research-title">Gentrification Beyond Global Cities</span>
-        <span class="research-question">Measuring gentrification beyond global cities</span>
+        <span class="research-question">Adapting international methodologies to identify and measure gentrification across Spanish cities.</span>
       </span>
       <span class="research-chevron" aria-hidden="true"></span>
     </summary>
     <div class="research-body">
-      <p>Gentrification research has largely focused on major metropolitan areas, while smaller and medium-sized cities have received comparatively less attention. This research adapts quantitative approaches to identify and measure gentrification dynamics in less-studied urban contexts, using the main cities in Galicia (A Coruña, Santiago de Compostela and Vigo) as a case study.</p>
+      <p>How can internationally established approaches to measuring gentrification be adapted to the Spanish urban context? Drawing on evidence from medium-sized cities in Galicia, this research develops an adaptation of existing methodologies that accounts for the specificities of the Spanish socioeconomic context and available statistical data. While empirically grounded in Galicia, the proposed framework is designed to be replicable across Spanish municipalities, facilitating the identification and comparative analysis of gentrification across different urban contexts.</p>
       <p>By combining socioeconomic indicators with spatial analysis, it reveals different patterns of neighbourhood transformation, including state-led gentrification, studentification and touristification.</p>
       <figure class="research-figure">
         <img src="assets/images/galicia-gentrification.jpg" alt="Research map of gentrification in Galician cities" loading="lazy" decoding="async">
