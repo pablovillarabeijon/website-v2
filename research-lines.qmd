@@ -1,136 +1,216 @@
 ---
 title: "Research lines"
 description: "Research on sustainable mobility interventions, the 15-minute city, perceived gentrification, policy acceptance and medium-sized cities."
+toc: false
 ---
 
 ```{=html}
+<style>
+/* Research lines only. The rest of the site keeps its existing styles. */
+.research-page {
+  max-width: var(--site-width, 1060px);
+  margin: 0 auto;
+  padding: 32px 28px 54px;
+  display: grid;
+  gap: 16px;
+}
+.research-page .research-card {
+  border: 1px solid var(--line, #e1e6e5);
+  border-radius: 6px;
+  background: white;
+  overflow: hidden;
+  scroll-margin-top: 150px;
+}
+.research-page .research-summary {
+  display: grid;
+  grid-template-columns: minmax(0, 30%) minmax(0, 1fr) 22px;
+  align-items: center;
+  gap: 26px;
+  padding: 16px;
+  cursor: pointer;
+  list-style: none;
+  transition: background-color .15s ease;
+}
+.research-page .research-summary::-webkit-details-marker { display: none; }
+.research-page .research-summary::marker { content: ""; }
+.research-page .research-summary:hover,
+.research-page .research-card[open] > .research-summary { background: var(--surface, #f6f8f8); }
+.research-page .research-summary:focus-visible { outline: 2px solid var(--accent, #1b737a); outline-offset: -3px; }
+.research-page .research-thumb {
+  display: block;
+  width: 100%;
+  height: 142px;
+  object-fit: contain;
+  object-position: center;
+  background: white;
+  border-radius: 3px;
+}
+.research-page .research-heading { display: block; min-width: 0; }
+.research-page .research-title {
+  display: block;
+  font-size: clamp(18px, 2.2vw, 23px);
+  font-weight: 600;
+  letter-spacing: -.025em;
+  line-height: 1.35;
+  color: var(--ink, #243035);
+  margin-bottom: 8px;
+}
+.research-page .research-question {
+  display: block;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--accent, #1b737a);
+}
+.research-page .research-chevron {
+  width: 11px;
+  height: 11px;
+  border-right: 2px solid var(--muted, #58646a);
+  border-bottom: 2px solid var(--muted, #58646a);
+  transform: rotate(45deg);
+  justify-self: center;
+  transition: transform .15s ease;
+}
+.research-page .research-card[open] .research-chevron { transform: rotate(225deg); }
+.research-page .research-body {
+  border-top: 1px solid var(--line, #e1e6e5);
+  padding: 26px 30px 28px;
+}
+.research-page .research-body p { margin: 0 0 1rem; }
+.research-page .research-figure { margin: 24px auto; text-align: center; }
+.research-page .research-figure img { display: block; width: auto; max-width: 100%; height: auto; margin: 0 auto; }
+.research-page .research-papers { border-top: 1px solid var(--line, #e1e6e5); padding-top: 16px; }
+.research-page .research-papers p { font-weight: 600; margin-bottom: 8px; }
+.research-page .research-papers ul { margin: 0; padding-left: 22px; }
+.research-page .research-papers li { margin-bottom: 8px; }
+.research-page .research-papers li:last-child { margin-bottom: 0; }
+@media (max-width: 767px) {
+  .research-page { padding: 30px 21px 42px; gap: 12px; }
+  .research-page .research-summary { grid-template-columns: minmax(0, 29%) minmax(0, 1fr) 14px; gap: 12px; padding: 12px; }
+  .research-page .research-thumb { height: 100px; }
+  .research-page .research-title { font-size: 17px; }
+  .research-page .research-question { font-size: 13px; }
+  .research-page .research-body { padding: 20px; }
+}
+@media (max-width: 460px) {
+  .research-page .research-summary { grid-template-columns: minmax(0, 1fr) 16px; }
+  .research-page .research-thumb { grid-column: 1 / -1; height: 128px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .research-page .research-summary, .research-page .research-chevron { transition: none; }
+}
+</style>
 <header class="page-hero inner-hero"><h1>Research lines</h1></header>
+<div class="research-page">
+  <details class="research-card" id="sustainable-mobility">
+    <summary class="research-summary">
+      <img class="research-thumb" src="assets/images/pedestrianization-tourism.png" alt="" decoding="async">
+      <span class="research-heading">
+        <span class="research-title">Sustainable Mobility and Neighbourhood Change</span>
+        <span class="research-question">Can active-mobility policies trigger gentrification?</span>
+      </span>
+      <span class="research-chevron" aria-hidden="true"></span>
+    </summary>
+    <div class="research-body">
+      <p>This research examines the impacts of pedestrianized streets and Superblocks on residential composition, commercial activity and housing markets using quasi-experimental methods. By identifying both the intended and unintended consequences of these interventions, it contributes to the design of urban policies that advance environmental sustainability while minimising displacement and social inequalities.</p>
+      <figure class="research-figure">
+        <img src="assets/images/pedestrianization-tourism.png" alt="Map of pedestrianisation and tourism" loading="lazy" decoding="async">
+      </figure>
+      <div class="research-papers">
+        <p>Related papers</p>
+        <ul>
+          <li><a href="https://doi.org/10.1016/j.trd.2025.104718">Can pedestrianization trigger gentrification? Analysis of Barcelona&#x27;s sociodemographic changes following pedestrianization schemes</a></li>
+          <li><a href="https://doi.org/10.1016/j.apgeog.2026.103947">The effects of pedestrianization on commercial dynamics a quasi-experimental study in Barcelona</a></li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="research-card" id="urban-proximity">
+    <summary class="research-summary">
+      <img class="research-thumb" src="assets/images/proximity-rents.png" alt="" decoding="async">
+      <span class="research-heading">
+        <span class="research-title">Urban Proximity and Housing Affordability</span>
+        <span class="research-question">Can cities become more accessible without becoming less affordable?</span>
+      </span>
+      <span class="research-chevron" aria-hidden="true"></span>
+    </summary>
+    <div class="research-body">
+      <p>This research explores how proximity to everyday amenities shapes housing markets within the 15-minute city framework. By combining spatial analysis with econometric modelling, it examines whether accessibility premiums vary across neighbourhoods and cities, providing insights into how urban planning can improve access to services while supporting more equitable housing outcomes.</p>
+      <figure class="research-figure">
+        <img src="assets/images/proximity-rents.png" alt="Research figure on proximity and rental prices" loading="lazy" decoding="async">
+      </figure>
+      <div class="research-papers">
+        <p>Related papers</p>
+        <ul>
+          <li><a href="https://doi.org/10.1016/j.cities.2026.106859">The impact of proximity to amenities on housing affordability: Insights from Mediterranean 15-minute cities.</a></li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="research-card" id="perceived-gentrification">
+    <summary class="research-summary">
+      <img class="research-thumb" src="assets/images/perceived-gentrification.png" alt="" decoding="async">
+      <span class="research-heading">
+        <span class="research-title">Objective and Perceived Gentrification</span>
+        <span class="research-question">How do residents perceive gentrification? Do these perceptions reflect measurable neighbourhood change?</span>
+      </span>
+      <span class="research-chevron" aria-hidden="true"></span>
+    </summary>
+    <div class="research-body">
+      <p>By combining census change indicators with survey data, we explore the relationship between objective and perceived gentrification, providing a more comprehensive understanding of how urban transformation is experienced. The high correlation between both types of measurements points at their complementarity.</p>
+      <figure class="research-figure">
+        <img src="assets/images/perceived-gentrification.png" alt="Research figure on objective and perceived gentrification" loading="lazy" decoding="async">
+      </figure>
+      <div class="research-papers">
+        <p>Related papers</p>
+        <ul>
+          <li><a href="https://doi.org/10.1080/07352166.2026.2638887">Perceived vs. objective gentrification: Bridging measurements of neighborhood change</a></li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="research-card" id="policy-acceptance">
+    <summary class="research-summary">
+      <img class="research-thumb" src="assets/images/acceptability-model.png" alt="" decoding="async">
+      <span class="research-heading">
+        <span class="research-title">Public Support for Sustainable Mobility Policies</span>
+        <span class="research-question">Why do sustainable urban interventions sometimes face opposition, even among environmentally minded residents?</span>
+      </span>
+      <span class="research-chevron" aria-hidden="true"></span>
+    </summary>
+    <div class="research-body">
+      <p>This research explores whether concerns about neighbourhood change and perceived gentrification shape public support for pedestrianisation, Superblocks and other sustainable mobility policies. By examining the social and political dimensions of urban transformation, it seeks to identify how cities can implement climate policies that are not only environmentally effective but also socially legitimate and broadly supported.</p>
+      <figure class="research-figure">
+        <img src="assets/images/acceptability-model.png" alt="Model of public support for sustainable mobility policies" loading="lazy" decoding="async">
+      </figure>
+    </div>
+  </details>
+
+  <details class="research-card" id="gentrification-mid-size-cities">
+    <summary class="research-summary">
+      <img class="research-thumb" src="assets/images/galicia-gentrification.jpg" alt="" decoding="async">
+      <span class="research-heading">
+        <span class="research-title">Gentrification Beyond Global Cities</span>
+        <span class="research-question">Measuring gentrification beyond global cities</span>
+      </span>
+      <span class="research-chevron" aria-hidden="true"></span>
+    </summary>
+    <div class="research-body">
+      <p>Gentrification research has largely focused on major metropolitan areas, while smaller and medium-sized cities have received comparatively less attention. This research adapts quantitative approaches to identify and measure gentrification dynamics in less-studied urban contexts, using the main cities in Galicia (A Coruña, Santiago de Compostela and Vigo) as a case study.</p>
+      <p>By combining socioeconomic indicators with spatial analysis, it reveals different patterns of neighbourhood transformation, including state-led gentrification, studentification and touristification.</p>
+      <figure class="research-figure">
+        <img src="assets/images/galicia-gentrification.jpg" alt="Research map of gentrification in Galician cities" loading="lazy" decoding="async">
+      </figure>
+      <div class="research-papers">
+        <p>Related papers</p>
+        <ul>
+          <li><a href="https://doi.org/10.1344/sn2026.30.53466">Xentrificación na Galicia urbana: unha proposta metodolóxica para cidades medianas aplicada á Coruña, Santiago de Compostela e Vigo</a></li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+</div>
 ```
-
-::: {.site-content}
-
-## **1. How Do Sustainable Mobility Interventions Reshape Neighbourhoods?**
-
-::: {.site-row}
-
-::: {.site-column style="flex: 6;"}
-
-![pedestrianization tourism](assets/images/pedestrianization-tourism.png){.site-image}
-
-:::
-
-::: {.site-column style="flex: 6;"}
-
-[Can active-mobility policies trigger gentrification?]{.mark}
-
-\
-
-This research examines the impacts of pedestrianized streeets and Superblocks on residential composition, commercial activity and housing markets using quasi-experimental methods. By identifying both the intended and unintended consequences of these interventions, it contributes to the design of urban policies that advance environmental sustainability while minimising displacement and social inequalities.
-
-**Related papers: **
-
-[Can pedestrianization trigger gentrification? Analysis of Barcelona's sociodemographic changes following pedestrianization schemes](https://doi.org/10.1016/j.trd.2025.104718)
-
-[The effects of pedestrianization on commercial dynamics a quasi-experimental study in Barcelona](https://doi.org/10.1016/j.apgeog.2026.103947)
-
-\
-
-:::
-
-:::
-
----
-
-## **2.** **The 15-Minute** **City and** **Housing** **Prices**
-
-::: {.site-row}
-
-::: {.site-column style="flex: 6;"}
-
-[Can cities become more accessible without becoming less affordable?]{.mark}
-
-\
-
-This research explores how proximity to everyday amenities shapes housing markets within the 15-minute city framework. By combining spatial analysis with econometric modelling, it examines whether accessibility premiums vary across neighbourhoods and cities, providing insights into how urban planning can improve access to services while supporting more equitable housing outcomes.
-
-**Related papers: **
-
-[The impact of proximity to amenities on housing affordability: Insights from Mediterranean 15-minute cities.](https://doi.org/10.1016/j.cities.2026.106859)
-
-:::
-
-::: {.site-column style="flex: 6;"}
-
-![proximity rents](assets/images/proximity-rents.png){.site-image}
-
-:::
-
-:::
-
----
-
-## **3. Objective Gentrification vs. Perceived Gentrification**
-
-::: {.site-row}
-
-::: {.site-column style="flex: 5;"}
-
-![perceived gentrification](assets/images/perceived-gentrification.png){.site-image}
-
-:::
-
-::: {.site-column style="flex: 7;"}
-
-[How do residents perceive gentrification? ]{.mark}
-
-[Do these perceptions reflect measurable neighbourhood change? ]{.mark}
-
-\
-
-By combining census change indicators with survey data, we explore the relationship between objective and perceived gentrification, providing a more comprehensive understanding of how urban transformation is experienced. The high correlation between both types of measurements points at their complementarity.
-
-**Related papers: **
-
-[Perceived vs. objective gentrification: Bridging measurements of neighborhood change](https://doi.org/10.1080/07352166.2026.2638887).
-
-:::
-
-:::
-
----
-
-## **4. Do Fears of Gentrification Shape Support for Superblocks?**
-
-::: {.site-row}
-
-::: {.site-column style="flex: 6;"}
-
-[Why do sustainable urban interventions sometimes face opposition, even among environmentally minded residents? ]{.mark}
-
-This research explores whether concerns about neighbourhood change and perceived gentrification shape public support for pedestrianisation, Superblocks and other sustainable mobility policies. By examining the social and political dimensions of urban transformation, it seeks to identify how cities can implement climate policies that are not only environmentally effective but also socially legitimate and broadly supported.
-
-:::
-
-::: {.site-column style="flex: 6;"}
-
-![acceptability model](assets/images/acceptability-model.png){.site-image}
-
-:::
-
-:::
-
----
-
-## **5.** **Measuring** **Gentrification** **in** **Mid-size** **Cities**
-
-![galicia gentrification](assets/images/galicia-gentrification.jpg){.site-image}
-
-[Measuring gentrification beyond global cities]{.mark}
-
-Gentrification research has largely focused on major metropolitan areas, while smaller and medium-sized cities have received comparatively less attention. This research adapts quantitative approaches to identify and measure gentrification dynamics in less-studied urban contexts, using the main cities in Galicia (A Coruña, Santiago de Compostela and Vigo) as a case study. By combining socioeconomic indicators with spatial analysis, it reveals different patterns of neighbourhood transformation, including state-led gentrification, studentification and touristification.
-
-**Related papers:**
-
-[Xentrificación na Galicia urbana: unha proposta metodolóxica para cidades medianas aplicada á Coruña, Santiago de Compostela e Vigo](https://doi.org/10.1344/sn2026.30.53466)
-
-:::
