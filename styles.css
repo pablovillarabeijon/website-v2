@@ -106,3 +106,23 @@ hr{border:0;border-top:1px solid var(--line);opacity:1;margin:36px 0}
   .social-links a.social-uab img { width:43px; height:40px; }
   .social-links a { min-height:40px; }
 }
+/* Conference spacing */
+
+/* Space between conferences */
+.conferences-content li {
+    margin-bottom: 12px;
+}
+
+/* Space between presentations */
+.conferences-content li li {
+    margin-bottom: 5px;
+}
+
+.conferences-content li p {
+    margin-bottom: 6px;
+}
+
+/* Space between years */
+.conferences-content section.level2 + section.level2 {
+    margin-top: 45px;
+}
