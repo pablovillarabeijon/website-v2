@@ -33,11 +33,11 @@ body-classes: home-page
           </figure>
           <figure class="carousel-slide" hidden>
             <img src="assets/images/conference-02.jpg" alt="Conference photograph">
-            <figcaption>Urban Transitions, 2026</figcaption>
+            <figcaption>Research stay in Montréal, 2025</figcaption>
           </figure>
           <figure class="carousel-slide" hidden>
             <img src="assets/images/conference-03.jpg" alt="Conference photograph">
-            <figcaption>CIG26, 2026</figcaption>
+            <figcaption>Institut d'Estudis Catalans presentation, 2026</figcaption>
           </figure>
           <div class="carousel-controls">
             <button type="button" data-prev aria-label="Previous photograph">‹</button>
