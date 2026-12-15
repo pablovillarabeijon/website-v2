@@ -13,39 +13,34 @@ project:
     - assets/**
     - site.js
     - robots.txt
-
 website:
   title: "Pablo Villar-Abeijón"
-  description: "Geography researcher at UAB studying sustainable urban transformations, mobility and gentrification."
-  # For local builds, optionally add your real URL here.
-  # GitHub Actions fills this automatically from the Pages settings.
-  # site-url: "https://YOUR_USERNAME.github.io/"
+  description: "Geography researcher studying sustainable urban transformations, mobility and gentrification."
   favicon: assets/favicon.svg
   image: assets/images/portrait.jpg
   open-graph: true
   twitter-card: true
   navbar:
-    title: "pablo villar-abeijon"
-    background: "#c9cebf"
-    foreground: "#171717"
-    collapse-below: xl
-    right:
-      - text: "Inicio"
+    title: "Pablo Villar-Abeijón"
+    background: light
+    foreground: dark
+    collapse-below: lg
+    left:
+      - text: Home
         href: index.qmd
-      - text: "Research lines"
+      - text: Research lines
         href: research-lines.qmd
-      - text: "CV"
+      - text: CV
         href: cv.qmd
-      - text: "Publications"
+      - text: Publications
         href: publications.qmd
-      - text: "Presentations & Conferences"
-        href: presentations-conferences.qmd
-      - text: "Teaching & Superv."
-        href: teaching-superv.qmd
-  search:
-    location: navbar
-    type: overlay
-
+      - text: Other
+        menu:
+          - text: Presentations & Conferences
+            href: presentations-conferences.qmd
+          - text: Teaching & Supervision
+            href: teaching-superv.qmd
+  search: false
 format:
   html:
     theme: cosmo
@@ -57,10 +52,9 @@ format:
     include-after-body: footer.html
     include-in-header:
       text: |
-        <meta name="google-site-verification" content="Tu4FsZrRtElVMlq8A8W2QQ0XR5SEXof4UOGI4HFRwaA" />
+        <meta name="robots" content="noindex, nofollow" />
     anchor-sections: false
     canonical-url: true
     smooth-scroll: true
-
 execute:
   enabled: false
