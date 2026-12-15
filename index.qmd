@@ -15,10 +15,10 @@ body-classes: home-page
       </div>
       <div class="about-copy">
         <p class="eyebrow">Urban geography · Sustainable mobility · Gentrification</p>
-        <p>I am a final-year PhD candidate in Geography at the Universitat Autònoma de Barcelona (UAB), where I am a member of the <a href="https://gemott-uab.cat/en/">GEMOTT</a> research group and hold a Joan Oró predoctoral fellowship.</p>
+        <p>Originally from Santiago de Compostela, I am a final-year PhD candidate in Geography at the Universitat Autònoma de Barcelona (UAB), where I am a member of the <a href="https://gemott-uab.cat/en/">GEMOTT</a> research group and hold a Joan Oró predoctoral fellowship.</p>
         <p>My research examines how sustainable urban transformations reshape neighbourhoods and inequalities. I am particularly interested in the relationships between active mobility interventions, gentrification, housing markets, commercial change and public support for sustainable mobility policies.</p>
         <p>Drawing primarily on quantitative and spatial methods, my work explores how cities can advance environmental sustainability while promoting social justice.</p>
-        <p>Originally from Santiago de Compostela, I enjoy exploring cities on foot and playing music outside academia.</p>
+        <p>When not doing research, I enjoy my time exploring cities on foot, playing piano and cello and going for a run just as an excuse to listen to my playlists.</p>
         <a class="text-link" href="research-lines.html">Explore my research <span aria-hidden="true">→</span></a>
       </div>
     </div>
