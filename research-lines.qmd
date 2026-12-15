@@ -201,7 +201,6 @@ toc: false
     </summary>
     <div class="research-body">
       <p>How can internationally established approaches to measuring gentrification be adapted to the Spanish urban context? Drawing on evidence from medium-sized cities in Galicia, this research develops an adaptation of existing methodologies that accounts for the specificities of the Spanish socioeconomic context and available statistical data. While empirically grounded in Galicia, the proposed framework is designed to be replicable across Spanish municipalities, facilitating the identification and comparative analysis of gentrification across different urban contexts.</p>
-      <p>By combining socioeconomic indicators with spatial analysis, it reveals different patterns of neighbourhood transformation, including state-led gentrification, studentification and touristification.</p>
       <figure class="research-figure">
         <img src="assets/images/galicia-gentrification.jpg" alt="Research map of gentrification in Galician cities" loading="lazy" decoding="async">
       </figure>
