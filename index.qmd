@@ -23,8 +23,7 @@ body-classes: home-page
       </div>
     </div>
   </section>
-  <section class="home-section" aria-labelledby="work-title">
-    <h2 id="work-title">Research in focus</h2>
+  <section class="home-section" aria-label="Research outputs and conference photograph">
     <div class="feature-grid">
       <div class="feature">
         <div class="map-carousel" aria-label="Research maps">
@@ -39,9 +38,7 @@ body-classes: home-page
       </div>
     </div>
   </section>
-  <section class="home-section map-section" aria-labelledby="map-title">
-    <h2 id="map-title">Research across cities</h2>
-    <p class="section-description">Explore the cities featured in selected published research projects.</p>
+  <section class="home-section map-section" aria-label="Interactive research map">
     <div class="interactive-map"><iframe title="Interactive map of research cities" src="assets/maps/research-map.html" loading="lazy"></iframe></div>
   </section>
 </div>
