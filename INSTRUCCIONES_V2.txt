@@ -1,9 +1,0 @@
-WEB V2 — SOLO PARA EL REPOSITORIO DE PRUEBAS
-
-1. Importa el repositorio original con https://github.com/new/import (o clónalo y súbelo a otro repositorio). Usa un nombre nuevo, por ejemplo website-v2. No cambies el repositorio original.
-2. Copia los archivos de este ZIP sobre los correspondientes en la copia. Conserva los demás archivos, especialmente assets/, site.js, scripts/configure_site.py y .github/workflows/publish.yml. Si subes por GitHub web, no arrastres el ZIP: descomprímelo y sube los archivos respetando las carpetas. Si GitHub bloquea alguna subida, usa GitHub Desktop o git.
-3. En el repositorio NUEVO, Settings > Pages > Source: GitHub Actions. En Actions, activa los workflows si procede, y ejecuta Publish Quarto website desde main. Si no aparece, comprueba que existe .github/workflows/publish.yml. La URL se obtiene en Settings > Pages.
-4. Para generar el mapa: abre la copia local del repositorio en RStudio, instala leaflet y htmlwidgets si faltan, establece el directorio de trabajo en la raíz y ejecuta source("scripts/build_research_map.R"). Sube assets/maps/research-map.html y el directorio assets/maps/research-map_files completo. La homepage cargará el mapa directamente desde tu GitHub Pages (sin Flourish). El mapa utiliza teselas externas de Carto/OSM y requiere internet. El script incluye un ejemplo basado en trabajos publicados; sustituye o amplía la tabla de ciudades según el objetivo del mapa.
-5. Esta versión incluye noindex,nofollow para no competir con la web original en Google. No impide el acceso público. Cuando quieras migrar, restaura la etiqueta google-site-verification del _quarto.yml original y retira noindex,nofollow. Conserva el repositorio y la URL originales al publicar los cambios definitivos.
-
-No se ha realizado un render real con Quarto ni ejecutado el mapa en R en el entorno de creación del ZIP. Revisa la versión de prueba en escritorio y móvil antes de migrar.
