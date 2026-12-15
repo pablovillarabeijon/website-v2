@@ -54,6 +54,7 @@ document.querySelectorAll('#quarto-header .navbar-nav .dropdown').forEach(dropdo
   title.textContent = 'On this page';
   nav.append(title);
   const list = document.createElement('ul');
+  let parentItem = null;
   const items = headings.map((heading, index) => {
     // Quarto may assign the anchor to a surrounding section rather than the h2.
     let target = heading.id ? heading : heading.closest('section[id]');
@@ -68,7 +69,15 @@ document.querySelectorAll('#quarto-header .navbar-nav .dropdown').forEach(dropdo
     link.textContent = heading.textContent.trim();
     if (heading.tagName === 'H3') link.className = 'toc-subheading';
     const li = document.createElement('li');
-    li.append(link); list.append(li);
+    li.append(link);
+    if (heading.tagName === 'H3' && parentItem) {
+      let children = parentItem.querySelector('ul');
+      if (!children) { children = document.createElement('ul'); parentItem.append(children); }
+      children.append(li);
+    } else {
+      list.append(li);
+      if (heading.tagName === 'H2') parentItem = li;
+    }
     return {heading, link};
   });
   nav.append(list);

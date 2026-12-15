@@ -8,28 +8,25 @@ description: "Publications by Pablo Villar-Abeijón on pedestrianization, urban 
 ```
 
 ::: {.site-content}
+## **Peer-reviewed publications** {#peer-reviewed-publications}
 
-## **2026**
+### **2026** {#section}
 
 -   **Villar-Abeijón, P.**, & Rodríguez-Barcón, A. (2026). Xentrificación na Galicia urbana: unha proposta metodolóxica para cidades medianas aplicada á Coruña, Santiago de Compostela e Vigo. ***Scripta Nova. Revista Electrónica de Geografía y Ciencias Sociales***, *30*. doi: [10.1344/sn2026.30.53466](https://doi.org/10.1344/sn2026.30.53466)**.** **Q3** in Geography, Planning and Development (SJR).
 
 \
-
 -   Mombelli, S., Cubells, J., **Villar-Abeijón, P.**, & Marquet, O. (2026). Media framing and political discourse of Barcelona's urban transformations (2016--2024). ***Cities***, *179*, 107443. doi: [10.1016/j.cities.2026.107443](https://doi.org/10.1016/j.cities.2026.107443)**.** **Q1/D1** in Urban Studies (SJR).
 
 \
-
 -   **Villar-Abeijón, P.**, Fernández Núñez, M. B., & Marquet, O. (2026). Perceived vs. objective gentrification: Bridging measurements of neighborhood change. ***Journal of Urban Affairs***, 1--26. doi: [10.1080/07352166.2026.2638887](https://www.tandfonline.com/doi/full/10.1080/07352166.2026.2638887). **Q1** in Urban Studies (SJR).
 
 \
-
 -   **Villar-Abeijón, P.**, Miralles-Guasch, C., & Marquet, O. (2026). The effects of pedestrianization on commercial dynamics a quasi-experimental study in Barcelona. ***Applied Geography***, 189, 103947. doi: [10.1016/j.apgeog.2026.103947](https://www.sciencedirect.com/science/article/pii/S0143622826000573). **Q1/D1** in Geography, Planning and Development (SJR).
 
 \
-
 -   **Villar-Abeijón, P.**, Miralles-Guasch, C., & Marquet, O. (2026). The impact of proximity to amenities on housing affordability: Insights from Mediterranean 15-minute cities. ***Cities***, 172, 106859. doi: [10.1016/j.cities.2026.106859](https://www.sciencedirect.com/science/article/pii/S0264275126000910). **Q1/D1** in Urban Studies (SJR).
 
-## **2025**
+### **2025** {#section-1}
 
 -   **Villar-Abeijón, P.**, Miralles Guasch, C., & Marquet Sardà, O. (2025). Can pedestrianization trigger gentrification? ***Transportation Research Part D: Transport and Environment***, 142, 104718. doi: [10.1016/j.trd.2025.104718](https://www.sciencedirect.com/science/article/pii/S1361920925001282?via%3Dihub). **Q1/D1** in Transportation (SJR).
 
@@ -46,10 +43,8 @@ description: "Publications by Pablo Villar-Abeijón on pedestrianization, urban 
 - **Praza.gal** · 24 October 2026. [A Galicia xentrificada: dos barrios populares ás zonas vellas e universitarias](https://praza.gal/acontece/a-galicia-xentrificada-dos-barrios-populares-as-zonas-vellas-e-universitarias)
 
 - **GCiencia** · 15 October 2026. [Os mapas da xentrificación en Galicia: estes son os barrios máis afectados](https://www.gciencia.com/investigacion/os-mapas-da-xentrificacion-en-galicia-estes-son-os-barrios-mais-afectados/)
-
 - **UAB Divulga** · 9 October 2026. [Pot la ciutat dels 15 minuts afectar l’assequibilitat de l’habitatge?](https://www.uab.cat/web/news-detail/can-the-15-minute-city-affect-housing-affordability-1345680342044.html?noticiaid=1345986830876)
 
 - **UAB Divulga** · 10 June 2025. [Pot la conversió en zona de vianants causar gentrificació?](https://www.uab.cat/web/news-detail/can-pedestrianization-trigger-gentrification-1345680342044.html?noticiaid=1345952275595)
-
 
 :::
